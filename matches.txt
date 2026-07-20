@@ -1,0 +1,69 @@
+r4_name	osm_name	score
+Terminal Purabaya	Terminal Purabaya	100.0
+Dukuh Menanggal	Dukuh Menanggal	100.0
+Siwalankerto A	Siwalankerto 2	92.85714285714286
+Taman Pelangi	Taman Pelangi	100.0
+Jemursari A	Jemursari 2A	95.65217391304348
+RSI Jemursari A	RSI Jemursari A	100.0
+Kantor Pertamina A	Kantor Pertamina A	100.0
+Kantor Dinas Kesehatan A	Kantor Dinas Kesehatan A	100.0
+Sidosermo Indah	Sidosermo Indah	100.0
+Nginden A	Nginden A	100.0
+Terminal Bratang	Terminal Bratang	100.0
+Taman Flora A	Taman Flora A	100.0
+UBAYA Ngagel B	UBAYA Ngagel B	100.0
+Krukah Timur	Krukah Timur	100.0
+Ngagel Jaya A	Ngagel Jaya A	100.0
+Puskesmas Pucang Sewu A	Puskesmas Pucang Sewu A	100.0
+Gedung Pamulangan A	Gedung Pamulangan A	100.0
+Gubeng Airlangga	Gubeng Airlangga	100.0
+Lapangan Hockey	Lapangan Hoki	85.71428571428572
+UNAIR Kampus A	Unair Kampus A	71.42857142857143
+Kedung Tarukan A	Kedung Tarukan A	100.0
+MojoKidul A	Mojokidul A	90.9090909090909
+SMKN 5 A	SMKN 5 A	100.0
+Simpang Dharmahusada Utara 1	Simpang Dharmahusada Utara 1	100.0
+Kalikepiting	Kaliasin	60.0
+Kalijudan Indah A	Kalijudan Indah 1	94.11764705882352
+SMP Hidayatul Ummah	SMP Hidayatul Ummah	100.0
+Mulyorejo B	Mulyorejo 2	90.9090909090909
+Suterejo Barat	Sutorejo Barat	92.85714285714286
+Dharmahusada RegencyGalaxy 2	Dharmahusada Regency	83.33333333333334
+Kertajaya Indah 2	Kertajaya Indah 2	100.0
+Bundaran ITS	Bundaran ITS	100.0
+PENS B	PENS B	100.0
+PENS A	PENS A	100.0
+ITS	ITS	100.0
+KONI MERR	KONI MERR	100.0
+Galaxy 1	Galaxy 1	100.0
+Unair 1	Unair 1	100.0
+Airlangga Convention Center	Airlangga Convenction Center	98.18181818181819
+SMA Hidayatul Ummah	SMA Hidayatul Ummah	100.0
+Kalijudan Indah 2	Kalijudan Indah 2	100.0
+Simpang Dharmahusada Utara 2	Simpang Dharmahusada Utara 2	100.0
+Dharmahusada Utara B	Simpang Dharmahusada Utara 1	79.16666666666666
+SWK Dharmahusada	SWK Dharmahusada	100.0
+SMKN 5 B	SMKN 5 B	100.0
+Mojokidul B	Mojokidul B	100.0
+Kedung Tarukan B	Kedung Tarukan B	100.0
+UNAIR Kampus A	Unair Kampus A	71.42857142857143
+RSUD Soetomo	RSUD Dr. Soetomo	85.71428571428572
+UNAIR Kampus B	Kampus B	72.72727272727273
+Gedung Pamulangan B	Gedung Pamulangan B	100.0
+Puskesmas Pucang Sewu B	Puskesmas Pucang Sewu B	100.0
+Ngagel Jaya B	Ngagel Jaya B	100.0
+Bilka	Bilka	100.0
+UBAYA Ngagel A	UBAYA Ngagel A	100.0
+Taman Flora B	Taman Flora B	100.0
+Manyar	Manyar	100.0
+Nginden B	Nginden B	100.0
+SMAN 16	SMAN 16	100.0
+Kantor Dinas Kesehatan B	Kantor Dinas Kesehatan B	100.0
+Kantor Pertamina B	Kantor Pertamina B	100.0
+RSI Jemursari B	RSI Jemursari B	100.0
+Jemursari 1B	Jemursari 1B	100.0
+Jemursari 1B	Jemursari 1B	100.0
+Jemur Ngawinan	Jemur Ngawinan	100.0
+Siwalankerto 2	Siwalankerto 2	100.0
+Kertomenanggal	Kertomenanggal	100.0
+Terminal Purabaya	Terminal Purabaya	100.0
